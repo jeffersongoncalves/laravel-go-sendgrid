@@ -2,6 +2,10 @@
 
 # Laravel Go SendGrid
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-sendgrid?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-sendgrid/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-sendgrid/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-sendgrid/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-sendgrid?style=flat-square)](LICENSE.md)
+
 [SendGrid](https://sendgrid.com) v3 API client for [Laravel for Go](https://laravel.com/go): send mail (plain, HTML or dynamic templates), marketing contacts and campaigns, stats, bounces, spam reports and email validation. Built on the framework's HTTP client, so `httpclienttest` fakes work in your tests.
 
 Go port of [jeffersongoncalves/laravel-sendgrid](https://github.com/jeffersongoncalves/laravel-sendgrid).
